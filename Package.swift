@@ -16,11 +16,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.19.0")
+            .exact("15.20.0")
         ),
         .package(
             url: "https://github.com/myTargetSDK/mytarget-ios-spm.git",
-            .exact("5.47.0")
+            .exact("5.49.0")
         ),
     ],
     targets: [
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPMyTargetAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-MyTarget/releases/download/15.19.0/TPMyTargetAdapter-15.19.0.xcframework.zip",
-            checksum: "fe879950d45543de71bcc6aceafa4d066541e7fbabad41da2115ce8ea2f2f4a6"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-MyTarget/releases/download/15.20.0/TPMyTargetAdapter-15.20.0.xcframework.zip",
+            checksum: "24087e981d8d430cc19225f4aa300019ad2cfeeb53444e7009c9ad7219554ec9"
         ),
     ]
 )
